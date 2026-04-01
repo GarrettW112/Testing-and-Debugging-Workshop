@@ -1,0 +1,48 @@
+﻿Task 1:
+
+
+Errors:
+
+
+subtract(self, a, b):
+Subtracts a from b instead of b from a (b-a instead of a-b)
+
+
+multiply(self, a, b):
+Typo, multiply is written as multiple in calculator.py
+
+
+is_prime(self, n):
+Flipped logic statement, n > 2 when it should have been n < 2
+
+
+is_even(self, n):
+Should be return n%2 == 0 not n%2 == 1
+
+
+is_fizzbuzz(self, n):
+Should be (self.is_even(n)), not just (is_even(n))
+
+
+The tests made it very easy to pinpoint which functions needed correction.  I was able to identify errors very quickly because of the test suite.  The syntax error in is_fizzbuzz was the only error that was not caught by the tests because there was no test dedicated to it.  It also took longer to even figure out what fizzbuzz was supposed to because of the lack of tests.  The main improvement I would suggest is just adding better test coverage, specifically for fizzbuzz.
+
+
+I have used unit testing a couple of times for previous classes.  I have not needed to use unit testing for any internships I have had so far.
+
+
+Task 2:
+
+
+The most likely spots where bugs could have been hiding would be bounds like preventing scores from becoming negative.  Another potentially important one would be ensuring total > 0.
+
+
+Line coverage only ensures that every line of code is covered, while branch coverage makes sure every logical path that is possible is covered.  My branch coverage was 90%.  
+
+
+The coverage report would not have pointed to buggy lines.  The coverage report judges the quality of the test suite more than the code itself.
+
+
+Test coverage is essential for making a meaningful test suite.  For tests to be effective, they need to cover all the ways the code might behave.
+
+
+Task 3
